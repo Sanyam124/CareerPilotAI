@@ -51,7 +51,7 @@ app.add_middleware(
 )
 
 
-@app.get("/health")
+@app.api_route("/health", methods=["GET", "HEAD"])
 def health_check():
     """Simple health check endpoint to verify the backend is running."""
     return {"status": "ok", "service": "CareerPilot AI Backend"}
